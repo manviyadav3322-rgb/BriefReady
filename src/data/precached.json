@@ -1,0 +1,556 @@
+{
+ "Hi! We need a modern website for our bakery. It should have a menu page and a contact form. Keep it simple, and we need it ASAP.": {
+  "items": [
+   {
+    "id": "i0",
+    "category": "Style Direction",
+    "status": "Unclear",
+    "exactQuote": "modern",
+    "span": [
+     14,
+     20
+    ],
+    "risk": "No style reference given; you may design the wrong look."
+   },
+   {
+    "id": "i1",
+    "category": "Deliverables / Scope",
+    "status": "Confirmed",
+    "exactQuote": "website for our bakery",
+    "span": [
+     21,
+     43
+    ],
+    "risk": "Stated in the request. Check the details before quoting."
+   },
+   {
+    "id": "i2",
+    "category": "Deliverables / Scope",
+    "status": "Confirmed",
+    "exactQuote": "menu page",
+    "span": [
+     62,
+     71
+    ],
+    "risk": "Stated in the request. Check the details before quoting."
+   },
+   {
+    "id": "i3",
+    "category": "Features",
+    "status": "Confirmed",
+    "exactQuote": "contact form",
+    "span": [
+     78,
+     90
+    ],
+    "risk": "Stated in the request. Check the details before quoting."
+   },
+   {
+    "id": "i4",
+    "category": "Deliverables / Scope",
+    "status": "Unclear",
+    "exactQuote": "simple",
+    "span": [
+     100,
+     106
+    ],
+    "risk": "Sounds small but has no boundary; extra work can creep in."
+   },
+   {
+    "id": "i5",
+    "category": "Deadline / Timeline",
+    "status": "Unclear",
+    "exactQuote": "ASAP",
+    "span": [
+     123,
+     127
+    ],
+    "risk": "No date given; “soon” means something different to everyone."
+   },
+   {
+    "id": "i6",
+    "category": "Content Owner",
+    "status": "Missing",
+    "exactQuote": null,
+    "span": null,
+    "risk": "Writing and photos may land on you unpaid."
+   },
+   {
+    "id": "i7",
+    "category": "Budget",
+    "status": "Missing",
+    "exactQuote": null,
+    "span": null,
+    "risk": "You cannot size the work to a budget."
+   },
+   {
+    "id": "i8",
+    "category": "Definition of Done",
+    "status": "Missing",
+    "exactQuote": null,
+    "span": null,
+    "risk": "No agreed point where the work ends."
+   }
+  ],
+  "score": 47,
+  "band": "High Risk",
+  "questions": [
+   {
+    "id": "Deliverables / Scope",
+    "priority": "High Priority",
+    "selected": true,
+    "text": "You wrote “simple”. What exactly should be delivered (pages, screens or files)?"
+   },
+   {
+    "id": "Deadline / Timeline",
+    "priority": "Blocker",
+    "selected": true,
+    "text": "You wrote “ASAP”. What date do you need it by?"
+   },
+   {
+    "id": "Budget",
+    "priority": "Blocker",
+    "selected": true,
+    "text": "What is your budget range?"
+   },
+   {
+    "id": "Content Owner",
+    "priority": "High Priority",
+    "selected": true,
+    "text": "Who will provide the text and images?"
+   },
+   {
+    "id": "Definition of Done",
+    "priority": "High Priority",
+    "selected": true,
+    "text": "Who approves the work, and what counts as finished?"
+   },
+   {
+    "id": "Style Direction",
+    "priority": "High Priority",
+    "selected": true,
+    "text": "You wrote “modern”. Can you share two examples of the look you want?"
+   },
+   {
+    "id": "assets",
+    "priority": "Nice to Have",
+    "selected": false,
+    "text": "Do you have a logo, photos or brand files to share?"
+   }
+  ]
+ },
+ "Our booking app looks dated. Can you redesign it to be clean and user-friendly, like Airbnb? Just a quick refresh of the home screen, search, etc. We will send the content. Budget is ₹40,000 and we need it within 3 weeks.": {
+  "items": [
+   {
+    "id": "i0",
+    "category": "Deliverables / Scope",
+    "status": "Confirmed",
+    "exactQuote": "app",
+    "span": [
+     12,
+     15
+    ],
+    "risk": "Stated in the request. Check the details before quoting."
+   },
+   {
+    "id": "i1",
+    "category": "Style Direction",
+    "status": "Unclear",
+    "exactQuote": "clean",
+    "span": [
+     55,
+     60
+    ],
+    "risk": "No style reference given; you may design the wrong look."
+   },
+   {
+    "id": "i2",
+    "category": "Definition of Done",
+    "status": "Unclear",
+    "exactQuote": "user-friendly",
+    "span": [
+     65,
+     78
+    ],
+    "risk": "No test for “easy to use”; sign-off can drag on."
+   },
+   {
+    "id": "i3",
+    "category": "Style Direction",
+    "status": "Unclear",
+    "exactQuote": "like Airbnb",
+    "span": [
+     80,
+     91
+    ],
+    "risk": "A reference was named, but not which parts to copy."
+   },
+   {
+    "id": "i4",
+    "category": "Deliverables / Scope",
+    "status": "Unclear",
+    "exactQuote": "Just a quick",
+    "span": [
+     93,
+     105
+    ],
+    "risk": "Sounds small but has no boundary; extra work can creep in."
+   },
+   {
+    "id": "i5",
+    "category": "Deliverables / Scope",
+    "status": "Confirmed",
+    "exactQuote": "home screen",
+    "span": [
+     121,
+     132
+    ],
+    "risk": "Stated in the request. Check the details before quoting."
+   },
+   {
+    "id": "i6",
+    "category": "Features",
+    "status": "Confirmed",
+    "exactQuote": "search",
+    "span": [
+     134,
+     140
+    ],
+    "risk": "Stated in the request. Check the details before quoting."
+   },
+   {
+    "id": "i7",
+    "category": "Deliverables / Scope",
+    "status": "Unclear",
+    "exactQuote": "etc.",
+    "span": [
+     142,
+     146
+    ],
+    "risk": "The list is open-ended."
+   },
+   {
+    "id": "i8",
+    "category": "Content Owner",
+    "status": "Confirmed",
+    "exactQuote": "We will send the content",
+    "span": [
+     147,
+     171
+    ],
+    "risk": "Stated in the request. Check the details before quoting."
+   },
+   {
+    "id": "i9",
+    "category": "Budget",
+    "status": "Confirmed",
+    "exactQuote": "₹40,000",
+    "span": [
+     183,
+     190
+    ],
+    "risk": "Stated in the request. Check the details before quoting."
+   },
+   {
+    "id": "i10",
+    "category": "Deadline / Timeline",
+    "status": "Confirmed",
+    "exactQuote": "within 3 weeks",
+    "span": [
+     206,
+     220
+    ],
+    "risk": "Stated in the request. Check the details before quoting."
+   }
+  ],
+  "score": 73,
+  "band": "Needs Clarification",
+  "questions": [
+   {
+    "id": "Deliverables / Scope",
+    "priority": "High Priority",
+    "selected": true,
+    "text": "You wrote “Just a quick”, “etc.”. What exactly should be delivered (pages, screens or files)?"
+   },
+   {
+    "id": "Definition of Done",
+    "priority": "High Priority",
+    "selected": true,
+    "text": "You wrote “user-friendly”. Who approves the work, and what counts as finished?"
+   },
+   {
+    "id": "Style Direction",
+    "priority": "High Priority",
+    "selected": true,
+    "text": "You wrote “clean”, “like Airbnb”. Can you share two examples of the look you want?"
+   },
+   {
+    "id": "assets",
+    "priority": "Nice to Have",
+    "selected": false,
+    "text": "Do you have a logo, photos or brand files to share?"
+   }
+  ]
+ },
+ "Need a logo for my new café. Something minimal and professional, nothing crazy. Affordable please, and soon.": {
+  "items": [
+   {
+    "id": "i0",
+    "category": "Deliverables / Scope",
+    "status": "Confirmed",
+    "exactQuote": "logo for my new café",
+    "span": [
+     7,
+     27
+    ],
+    "risk": "Stated in the request. Check the details before quoting."
+   },
+   {
+    "id": "i1",
+    "category": "Style Direction",
+    "status": "Unclear",
+    "exactQuote": "minimal",
+    "span": [
+     39,
+     46
+    ],
+    "risk": "No style reference given; you may design the wrong look."
+   },
+   {
+    "id": "i2",
+    "category": "Style Direction",
+    "status": "Unclear",
+    "exactQuote": "professional",
+    "span": [
+     51,
+     63
+    ],
+    "risk": "No style reference given; you may design the wrong look."
+   },
+   {
+    "id": "i3",
+    "category": "Deliverables / Scope",
+    "status": "Unclear",
+    "exactQuote": "nothing crazy",
+    "span": [
+     65,
+     78
+    ],
+    "risk": "Sounds small but has no boundary; extra work can creep in."
+   },
+   {
+    "id": "i4",
+    "category": "Budget",
+    "status": "Unclear",
+    "exactQuote": "Affordable",
+    "span": [
+     80,
+     90
+    ],
+    "risk": "No amount given; price expectations may not match."
+   },
+   {
+    "id": "i5",
+    "category": "Deadline / Timeline",
+    "status": "Unclear",
+    "exactQuote": "soon",
+    "span": [
+     103,
+     107
+    ],
+    "risk": "No date given; “soon” means something different to everyone."
+   },
+   {
+    "id": "i6",
+    "category": "Features",
+    "status": "Missing",
+    "exactQuote": null,
+    "span": null,
+    "risk": "Required behaviour is unknown."
+   },
+   {
+    "id": "i7",
+    "category": "Content Owner",
+    "status": "Missing",
+    "exactQuote": null,
+    "span": null,
+    "risk": "Writing and photos may land on you unpaid."
+   },
+   {
+    "id": "i8",
+    "category": "Definition of Done",
+    "status": "Missing",
+    "exactQuote": null,
+    "span": null,
+    "risk": "No agreed point where the work ends."
+   }
+  ],
+  "score": 33,
+  "band": "High Risk",
+  "questions": [
+   {
+    "id": "Deliverables / Scope",
+    "priority": "High Priority",
+    "selected": true,
+    "text": "You wrote “nothing crazy”. What exactly should be delivered (pages, screens or files)?"
+   },
+   {
+    "id": "Deadline / Timeline",
+    "priority": "Blocker",
+    "selected": true,
+    "text": "You wrote “soon”. What date do you need it by?"
+   },
+   {
+    "id": "Budget",
+    "priority": "Blocker",
+    "selected": true,
+    "text": "You wrote “Affordable”. What is your budget range?"
+   },
+   {
+    "id": "Features",
+    "priority": "High Priority",
+    "selected": true,
+    "text": "Which features must work on day one?"
+   },
+   {
+    "id": "Content Owner",
+    "priority": "High Priority",
+    "selected": true,
+    "text": "Who will provide the text and images?"
+   },
+   {
+    "id": "Definition of Done",
+    "priority": "High Priority",
+    "selected": true,
+    "text": "Who approves the work, and what counts as finished?"
+   },
+   {
+    "id": "Style Direction",
+    "priority": "High Priority",
+    "selected": true,
+    "text": "You wrote “minimal”, “professional”. Can you share two examples of the look you want?"
+   },
+   {
+    "id": "assets",
+    "priority": "Nice to Have",
+    "selected": false,
+    "text": "Do you have a logo, photos or brand files to share?"
+   }
+  ]
+ },
+ "Build a modern website quickly.": {
+  "items": [
+   {
+    "id": "i0",
+    "category": "Style Direction",
+    "status": "Unclear",
+    "exactQuote": "modern",
+    "span": [
+     8,
+     14
+    ],
+    "risk": "No style reference given; you may design the wrong look."
+   },
+   {
+    "id": "i1",
+    "category": "Deliverables / Scope",
+    "status": "Confirmed",
+    "exactQuote": "website",
+    "span": [
+     15,
+     22
+    ],
+    "risk": "Stated in the request. Check the details before quoting."
+   },
+   {
+    "id": "i2",
+    "category": "Deadline / Timeline",
+    "status": "Unclear",
+    "exactQuote": "quickly",
+    "span": [
+     23,
+     30
+    ],
+    "risk": "No date given; “soon” means something different to everyone."
+   },
+   {
+    "id": "i3",
+    "category": "Features",
+    "status": "Missing",
+    "exactQuote": null,
+    "span": null,
+    "risk": "Required behaviour is unknown."
+   },
+   {
+    "id": "i4",
+    "category": "Content Owner",
+    "status": "Missing",
+    "exactQuote": null,
+    "span": null,
+    "risk": "Writing and photos may land on you unpaid."
+   },
+   {
+    "id": "i5",
+    "category": "Budget",
+    "status": "Missing",
+    "exactQuote": null,
+    "span": null,
+    "risk": "You cannot size the work to a budget."
+   },
+   {
+    "id": "i6",
+    "category": "Definition of Done",
+    "status": "Missing",
+    "exactQuote": null,
+    "span": null,
+    "risk": "No agreed point where the work ends."
+   }
+  ],
+  "score": 26,
+  "band": "High Risk",
+  "questions": [
+   {
+    "id": "Deadline / Timeline",
+    "priority": "Blocker",
+    "selected": true,
+    "text": "You wrote “quickly”. What date do you need it by?"
+   },
+   {
+    "id": "Budget",
+    "priority": "Blocker",
+    "selected": true,
+    "text": "What is your budget range?"
+   },
+   {
+    "id": "Features",
+    "priority": "High Priority",
+    "selected": true,
+    "text": "Which features must work on day one?"
+   },
+   {
+    "id": "Content Owner",
+    "priority": "High Priority",
+    "selected": true,
+    "text": "Who will provide the text and images?"
+   },
+   {
+    "id": "Definition of Done",
+    "priority": "High Priority",
+    "selected": true,
+    "text": "Who approves the work, and what counts as finished?"
+   },
+   {
+    "id": "Style Direction",
+    "priority": "High Priority",
+    "selected": true,
+    "text": "You wrote “modern”. Can you share two examples of the look you want?"
+   },
+   {
+    "id": "assets",
+    "priority": "Nice to Have",
+    "selected": false,
+    "text": "Do you have a logo, photos or brand files to share?"
+   }
+  ]
+ }
+}
